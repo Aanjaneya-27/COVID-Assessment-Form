@@ -25,6 +25,6 @@ This web form mimics a step-by-step health screening process. Users answer simpl
 ├── js :- 
 │ └── script.js
 - Built With
-- HTML5
+- HTML
 - CSS3 (Flexbox + Shadows)
 - Vanilla JavaScrip
