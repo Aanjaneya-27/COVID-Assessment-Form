@@ -19,7 +19,7 @@ This web form mimics a step-by-step health screening process. Users answer simpl
 
    Project Structure :-
   covid-assessment-form/
-├── index.html
+├── index.html.
 ├── css-
 │ └── style.css
 ├── js :- 
